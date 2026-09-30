@@ -1,0 +1,11 @@
+# ESP-IDF build output & SDK configuration
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.ci
+managed_components/
+
+# VS Code & OS files
+.vscode/
+.DS_Store
+Thumbs.db
