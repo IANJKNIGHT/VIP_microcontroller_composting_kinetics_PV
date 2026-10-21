@@ -1,6 +1,6 @@
 #ifndef I2C_H
 #define I2C_H
 
-void init_ina219(void);
+void init_i2c(void);
 
-#endif // INA219_I2C_H
+#endif // I2C_H
